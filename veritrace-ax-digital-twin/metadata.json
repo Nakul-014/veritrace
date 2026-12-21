@@ -1,0 +1,6 @@
+{
+  "name": "VeriTrace AX",
+  "description": "Offline-capable 3D Digital Twin and Verification Validity Engine for aerospace battery assembly assurance and dependency-aware re-verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
